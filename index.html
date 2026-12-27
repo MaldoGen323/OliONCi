@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8f9f7">
+    <meta name="description" content="OliONCi is a private research workspace for rare cancer genomics and bioinformatics.">
+    <title>OliONCi — Rare cancer research workspace</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar" aria-label="Workspace navigation">
+        <a class="brand" href="#home" aria-label="OliONCi home">
+          <img class="brand-mark" src="assets/olionci-logo.png" alt="">
+          <span class="brand-name">OliONCi<span class="brand-star" aria-hidden="true">✦</span></span>
+        </a>
+        <div class="workspace-label">RESEARCH WORKSPACE</div>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation"></nav>
+        <div class="sidebar-bottom">
+          <div class="privacy-card">
+            <span class="privacy-icon" aria-hidden="true">⌑</span>
+            <div>
+              <strong>Research workspace</strong>
+              <span>Prototype · no sign-in</span>
+            </div>
+            <span class="status-dot" aria-hidden="true"></span>
+          </div>
+          <div class="profile-row">
+            <span class="avatar" aria-hidden="true">O</span>
+            <span class="profile-copy"><strong>Researcher</strong><span>Personal workspace</span></span>
+            <span class="profile-menu" aria-hidden="true">···</span>
+          </div>
+        </div>
+      </aside>
+
+      <div class="workspace">
+        <header class="topbar">
+          <button class="mobile-menu" id="mobile-menu" type="button" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+          <div class="breadcrumb"><span>Workspace</span><span aria-hidden="true">/</span><strong id="breadcrumb-current">Home</strong></div>
+          <div class="topbar-actions">
+            <label class="global-search">
+              <span class="search-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Search current section</span>
+              <input id="section-search" type="search" placeholder="Search this section" autocomplete="off">
+              <kbd>/</kbd>
+            </label>
+            <button class="mobile-search-toggle" id="mobile-search-toggle" type="button" aria-label="Open section search" aria-controls="section-search" aria-expanded="false">
+              <span class="search-icon" aria-hidden="true"></span>
+            </button>
+            <span class="topbar-divider" aria-hidden="true"></span>
+            <span class="workspace-avatar" aria-label="Researcher profile">R</span>
+          </div>
+        </header>
+        <main class="main-content" id="main-content" tabindex="-1"></main>
+        <footer class="site-footer">
+          <span>OliONCi <span aria-hidden="true">✦</span></span>
+          <span>Local prototype · No secure storage · Not for clinical decision-making</span>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>
